@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авто запчасти - AVT-ZAP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-inner">
+            <div class="nav-left">
+                <img src="svg/placeholder 1.svg" width="20" height="20" alt="">
+                <div class="city-dropdown">
+                    <button class="city-toggle">
+                        Ваш город: <span class="city-name">Москва</span>
+                    </button>
+                    <ul class="city-list">
+                        <h1 class="header_list">Выберите свой город</h1>
+                        <form action="" method="get">
+                            <input class="form_list" name="s" placeholder="Ваш город" type="search">
+                        </form>
+                        <li class="first_list"><a href="#">Москва</a></li>
+                        <li class="next_list"><a href="#">Санкт-Петербург</a></li>
+                        <li class="next_list"><a href="#">Новосибирск</a></li>
+                        <li class="next_list"><a href="#">Екатеринбург</a></li>
+                        <li class="next_list"><a href="#">Казань</a></li>
+                    </ul>
+                </div>
+                <span class="nav-toggle">Информация <img src="svg/Chevron Right 1.svg" class="chev" alt=""></span>
+                <span class="nav-toggle">Сотрудничество <img src="svg/Chevron Right 1.svg" class="chev" alt=""></span>
+            </div>
+            <div class="nav-right">
+                <a href="#">Доставка</a>
+                <a href="#">Оплата</a>
+                <a href="#">Гарантия</a>
+                <a href="#">Новости</a>
+                <a href="#">Журнал</a>
+                <a href="#">О магазине</a>
+                <a href="#">Контакты</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-main">
+        <div class="header-inner">
+            <div class="logo-box">
+                <img class="svg1" src="svg/Mask Group.svg" alt="">
+                <div class="logo-txt">
+                    <div class="logo-title"><a href="#">AVT-ZAP</a></div>
+                    <div class="logo-desc"><a href="#">Интернет-магазин запчастей<br>для АКПП</a></div>
+                </div>
+            </div>
+            <div class="time-box">
+                <img src="svg/time (1) 1.svg" alt="">
+                <span>Мы работаем: будни - 9:00-21:00<br>сб. - 10:00-15:00</span>
+            </div>
+            <div class="gps-box">
+                <img src="svg/placeholder 2.svg" alt="">
+                <span>Невский пр-т, д. 45</span>
+            </div>
+            <img src="svg/Group 213.png" class="wa-img" alt="">
+            <div class="phone-box">
+                <a href="tel:+73832919286">+7 383 291 92 86</a>
+                <a href="#" class="phone-link">форма обратной связи</a>
+            </div>
+        </div>
+        
+        <div class="header-bottom-inner">
+            <button class="btn-catalog">
+                <span class="burger"><span></span><span></span><span></span></span> Каталог
+            </button>
+            <div class="catalog-dropdown">
+                <ul>
+                    <li><a href="#">Сцепление</a></li>
+                    <li><a href="#">Масла</a></li>
+                    <li><a href="#">Радиаторы</a></li>
+                    <li><a href="#">Фильтры</a></li>
+                    <li><a href="#">Фрикционные диски</a></li>
+                </ul>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск по наименованию или артикулу">
+                <button>Найти</button>
+            </div>
+            <div class="icons-box">
+                <div class="icon-item"><img src="svg/user (1) 1.svg" alt="">Войти</div>
+                <div class="icon-item"><img src="svg/heart 1.svg" alt="">Избранное</div>
+                <div class="icon-item"><img src="svg/Group2.svg" alt=""> В корзине<br>нет товаров</div>
+            </div>
+            <div class="modal-overlay" id="login-modal">
+                <div class="modal-content">
+                    <button class="modal-close">&times;</button>
+                    <h2>Вход в личный кабинет</h2>
+                    <form>
+                        <input type="email" placeholder="E-mail" required>
+                        <input type="password" placeholder="Пароль" required>
+                        <button type="submit" class="btn-blue">Войти</button>
+                    </form>
+                </div>
+            </div>
+            <div class="modal-overlay" id="cart-modal">
+                <div class="modal-content">
+                    <button class="modal-close">&times;</button>
+                    <h2>Ваша корзина</h2>
+                    <div class="cart-items">
+                        <p>Пока пусто...</p>
+                    </div>
+                    <button class="btn-blue">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        
+        <section class="hero-section">
+            <div class="hero-banner">
+                <div class="hero-txt">
+                    <h1>Сцепление в сборе</h1>
+                    <p class="subtitle">0AMCLUTCH</p>
+                    <div class="price-row">
+                        <span class="price-main">14 499,99 ₽</span>
+                        <span class="price-old">18 550,99 ₽</span>
+                    </div>
+                    <button class="btn-blue">В корзину</button>
+                </div>
+                <img src="svg/avt-zap_main_page_v01 (1) 1.png" class="hero-img" alt="Сцепление">
+                <div class="dots">
+                    <span class="active"></span><span></span><span></span>
+                </div>
+                <button class="arrow-btn left"><img src="svg/arrow-left.svg" alt=""></button>
+                <button class="arrow-btn right"><img src="svg/arrow-right.svg" alt=""></button>
+            </div>
+
+            <div class="hero-side">
+                <div class="promo-card">
+                    <p class="promo-tag">Акция</p>
+                    <div class="promo-content">
+                        <img src="svg/avt-zap_main_page_v01 (1)йцу 5.png" class="promo-img" alt="">
+                        <div class="promo-text">
+                            <p class="promo-title">Обгонная муфта<br>гидротрансформатор</p>
+                            <p class="promo-sub">BW-SP-2 SONNAX</p>
+                        </div>
+                    </div>
+                    <div class="promo-bottom">
+                        <div class="promo-price"><span>4 430₽</span> <span class="price-old">5 430₽</span></div>
+                        <button class="btn-cart-small"><img src="svg/cart-icon.svg" alt=""></button>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <p class="promo-tag">Акция</p>
+                    <div class="promo-content">
+                        <img src="svg/product-2.png" class="promo-img" alt="">
+                        <div class="promo-text">
+                            <p class="promo-title">Комплект фрикционных<br>дисков</p>
+                            <p class="promo-sub">BW-SP-2 SONNAX</p>
+                        </div>
+                    </div>
+                    <div class="promo-bottom">
+                        <div class="promo-price"><span>4 430₽</span> <span class="price-old">5 430₽</span></div>
+                        <button class="btn-cart-small"><img src="svg/cart-icon.svg" alt=""></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-row">
+            <div class="cat-card">
+                <h3>Масла</h3>
+                <p>Трансмиссионное масло;<br>присадка в масло акпп</p>
+                <button class="btn-small">Перейти</button>
+                <img src="svg/cat-oil.png" alt="">
+            </div>
+            <div class="cat-card">
+                <h3>Фильтры</h3>
+                <p>Масляный фильтр;<br>фильтр воздушный</p>
+                <button class="btn-small">Перейти</button>
+                <img src="svg/cat-filter.png" alt="">
+            </div>
+            <div class="cat-card">
+                <h3>Радиаторы</h3>
+                <p>Дополнительные<br>радиаторы</p>
+                <button class="btn-small">Перейти</button>
+                <img src="svg/cat-radiator.png" alt="">
+            </div>
+        </section>
+
+        <section class="tabs-section">
+            <button class="tab active">Подборки товаров</button>
+            <button class="tab">Акции</button>
+            <button class="tab">Сейчас покупают</button>
+        </section>
+
+        <section class="product-grid">
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-1.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card sell-card">
+                <span class="badge">-40%</span>
+                <div class="img-wrap"><img src="svg/product-2.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Комплект фрикционных дисков</h4>
+                <div class="price-wrap">
+                    <span class="price">4 430₽</span>
+                    <span class="price-old">5 430₽</span>
+                </div>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-1.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-4.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-1.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card sell-card">
+                <span class="badge">-40%</span>
+                <div class="img-wrap"><img src="svg/product-2.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Комплект фрикционных дисков</h4>
+                <div class="price-wrap">
+                    <span class="price">4 430₽</span>
+                    <span class="price-old">5 430₽</span>
+                </div>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-1.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-4.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+        <div class="img-wrap"><img src="svg/product-1.png" alt=""></div>
+        <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+        <h4 class="title">Intermediate accumelator sleeve</h4>
+        <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+        <div class="actions">
+            <button class="btn-blue">В корзину</button>
+            <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+        </div>
+    </div>
+    <div class="product-card sell-card">
+                <span class="badge">-40%</span>
+                <div class="img-wrap"><img src="svg/product-2.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Комплект фрикционных дисков</h4>
+                <div class="price-wrap">
+                    <span class="price">4 430₽</span>
+                    <span class="price-old">5 430₽</span>
+                </div>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-1.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+            <div class="product-card all-card">
+                <div class="img-wrap"><img src="svg/product-4.png" alt=""></div>
+                <div class="rating">★ 4.5 <span class="reviews">10 отзывов</span></div>
+                <h4 class="title">Intermediate accumelator sleeve</h4>
+                <p class="price-request">ЦЕНА <a href="#">по запросу</a></p>
+                <div class="actions">
+                    <button class="btn-blue">В корзину</button>
+                    <button class="btn-heart"><img src="svg/heart-outline.svg" alt=""></button>
+                </div>
+            </div>
+        </section>
+
+        <div class="show-more-wrap">
+            <button class="btn-show-more">Показать еще</button>
+        </div>  
+
+        <section class="news-section">
+            <h2 class="news-title">НОВОСТИ</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <span class="news-date">3 ноября</span>
+                    <h3><a href="#">Изменения на сайте</a></h3>
+                    <p>Недавно на сайте мы ввели очередную порцию изменений, которые, как нам кажется, должны улучшить функциональность сайта и сделать его более удобным для пользователей. Реакция посетителей не заставила себя долго ждать...</p>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2 ноября</span>
+                    <h3><a href="#">Вышла новая версия для мобильных приложений</a></h3>
+                    <p>Что нового в 2.0:<br>— добавлена история поиска;<br>— добавлена синхронизация с сервером;<br>— исправление ошибок.</p>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">1 ноября</span>
+                    <h3><a href="#">Очередная порция обновлений для мобильных приложений</a></h3>
+                    <p>Что нового добавлено:<br>— поддержка пуш-уведомлений;<br>— разделы для покупателей;<br>— просмотр покупателя в заказах;<br>— возможность поиска;<br>— исправление ошибок.</p>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">31 октября</span>
+                    <h3><a href="#">Интерфейс заказов для покупателей стал более функциональным</a></h3>
+                    <p>Он позволяет выводить все формируемые системой уведомления(e-mail, смс, web) в едином окне с системой удобной фильтрации поиска.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>КАТАЛОГ</h4>
+                <ul>
+                    <li><a href="#">Каталог запчастей</a></li>
+                    <li><a href="#">Масла</a></li>
+                    <li><a href="#">Фильтра</a></li>
+                    <li><a href="#">Радиаторы</a></li>
+                    <li><a href="#">Sonnax</a></li>
+                    <li><a href="#">Manual</a></li>
+                    <li><a href="#">Новинки</a></li>
+                    <li><a href="#">Акции</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>РУБРИКАТОР</h4>
+                <ul>
+                    <li><a href="#">Доставка</a></li>
+                    <li><a href="#">Оплата</a></li>
+                    <li><a href="#">Гарантия</a></li>
+                    <li><a href="#">Новости</a></li>
+                    <li><a href="#">Журнал</a></li>
+                    <li><a href="#">О магазине</a></li>
+                    <li><a href="#">Контактная информация</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>ИНФОРМАЦИЯ</h4>
+                <ul>
+                    <li><a href="#">Пользовательское соглашение об использовании персональных данных</a></li>
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                    <li><a href="#">Соглашение на рассылку рекламных материалов</a></li>
+                    <li><a href="#">Политика возвратов</a></li>
+                </ul>
+                <div class="footer-pay">
+                    <p>Мы принимаем</p>
+                    <img src="svg/kisspng-mastercard-money-foothills-florist-business-visa-visa-mastercard-5b4d917e5dd4a1 1.svg" alt="Visa">
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>КОНТАКТЫ</h4>
+                <p class="footer-phone">+7 383 291 92 86</p>
+                <a href="mailto:info@avt-zap.ru" class="footer-email">info@avt-zap.ru</a>
+                <p class="footer-online">Мы онлайн, воспользуйтесь <a href="#">Форма обратной связи</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>АДРЕС</h4>
+                <p>г. Новосибирск,<br>ул. Планировочная, 5, офис 105</p>
+                <p class="footer-subscribe-text">Подпишитесь на нашу рассылку и вы первыми узнаете о скидках и акциях</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Введите ваш email">
+                    <button type="submit">Подписаться</button>
+                </form>
+                <div class="footer-social">
+                    <a href="#"><img src="svg/facebook 1.svg" alt="FB"></a>
+                    <a href="#"><img src="svg/telegram.svg" alt="TG"></a>
+                    <a href="#"><img src="svg/twitter.svg" alt="TW"></a>
+                    <a href="#"><img src="svg/google-plus.svg" alt="G+"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2017 © ООО «АВТ-ЗАП» - запчасти для акпп</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
